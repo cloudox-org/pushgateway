@@ -3,9 +3,9 @@
 %global group prometheus
 
 Name:    pushgateway
-Version: 1.11.3
+Version: 1.11.4
 Release: 1%{?dist}
-Summary: Prometheus push acceptor for ephemeral and batch jobs.
+Summary: Prometheus push acceptor for ephemeral and batch jobs
 License: ASL 2.0
 URL:     https://github.com/prometheus/pushgateway
 
@@ -57,5 +57,10 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 1.11.3
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.11.4-1
+- Update to 1.11.4
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- [ENHANCEMENT] Add distroless Docker image variant
+- [BUGFIX] Update dependencies to pull in possibly relevant bugfixes, build binaries with Go 1.27
+* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 1.11.3-1
 - Initial packaging for the 1.11.3 branch
